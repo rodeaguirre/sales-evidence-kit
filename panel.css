@@ -1,0 +1,25 @@
+/* SPDX-License-Identifier: MIT */
+:host { display:block; font:15px/1.5 system-ui,sans-serif; color:#173340; }
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+.tabs,.actions { display:flex; gap:7px; flex-wrap:wrap }
+.tabs { border-bottom:1px solid #d4dfe3; padding:0 0 14px }
+button,input,textarea,select { color:inherit; font:inherit; border:1px solid #bccdd1; border-radius:9px; padding:9px 11px; background:#fff }
+button { font-weight:600; font-size:14px; cursor:pointer }
+button[aria-pressed=true],button.primary { background:#055c62; color:white; border-color:#055c62 }
+button:hover:not(:disabled) { border-color:#05727a; box-shadow:0 0 0 1px #05727a }
+button:disabled { opacity:.5; cursor:default }
+:focus-visible { outline:3px solid #efac52; outline-offset:1px }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:24px; margin-top:18px }
+.fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+label { display:flex; flex-direction:column; gap:5px; font-size:13px; font-weight:600 }
+.wide { grid-column:1/-1 }
+input,textarea,select { min-width:0; width:100%; font-size:15px; font-weight:400 }
+textarea { resize:vertical }
+h3,p { margin:0 0 14px }
+p,small { color:#445f6c }
+.result { background:#eff6f5; border-radius:14px; padding:18px; position:sticky; top:0; max-height:80vh; overflow:auto }
+.status { font-size:14px; font-weight:650; margin:10px 0; color:#705119 }
+pre { margin:0 0 18px; font:inherit; white-space:pre-wrap; overflow-wrap:anywhere }
+@media(max-width:760px){.layout{grid-template-columns:1fr;gap:14px}.result{max-height:none;position:static}.tabs button{flex:1;padding:8px}}
+@media(max-width:440px){.fields{grid-template-columns:1fr}}

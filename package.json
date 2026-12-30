@@ -1,0 +1,13 @@
+{
+  "name": "sales-evidence-kit",
+  "version": "1.0.0",
+  "description": "Offline B2B sales discovery and evidence review tools in Spanish",
+  "main": "core.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
