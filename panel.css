@@ -23,3 +23,13 @@ p,small { color:#445f6c }
 pre { margin:0 0 18px; font:inherit; white-space:pre-wrap; overflow-wrap:anywhere }
 @media(max-width:760px){.layout{grid-template-columns:1fr;gap:14px}.result{max-height:none;position:static}.tabs button{flex:1;padding:8px}}
 @media(max-width:440px){.fields{grid-template-columns:1fr}}
+
+details,.changes:not(:empty){background:white;border:1px solid #ccdadd;border-radius:10px;padding:12px;margin-bottom:14px;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:650;color:#055c62}
+details p{white-space:pre-line;font-size:14px;margin:10px 0}
+.extras>button{margin:0 0 12px}
+.delta{display:grid;grid-template-columns:18px 1fr;align-items:start;margin:12px 0;font-weight:500;white-space:pre-wrap}
+.delta input{width:16px;height:16px;accent-color:#055c62}
+h4{margin:0 0 4px}
+.layout section{min-width:0}
+.result{scrollbar-gutter:stable}

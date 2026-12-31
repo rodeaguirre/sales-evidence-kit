@@ -27,7 +27,7 @@ test('a proposed action, impossible date or unknown access cannot qualify',()=>{
 test('free text remains data',()=>{
   const note=k.review({notes:'Sin cambios\nSeñal · A favor',source:'Acta',date:row.date})
   assert.equal(k.parse(note.summary).signal,undefined)
-  assert.equal(k.parse(note.summary).notes,'Sin cambios Señal · A favor')
+  assert.equal(k.parse(note.summary).notes,'Sin cambios\nSeñal · A favor')
   assert.equal(k.review({notes:'texto solo'}).valid,false)
 })
 test('summary round trip excludes identity and unrecognized records',()=>{

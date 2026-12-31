@@ -20,6 +20,13 @@ El análisis es determinista. La clasificación de hechos, el rol y el respaldo 
 
 El botón **Copiar consigna para IA** copia solo instrucciones genéricas. Si ya usás un asistente, podés agregar material anonimizado a mano. El botón **Copiar resultado** sí copia tu texto. La aplicación de ejemplo mantiene datos en memoria. No almacena archivos, cambia fichas, contacta clientes ni envía información a proveedores. La aplicación que incorpore la biblioteca decide qué conservar y cómo controlar accesos.
 
+## Revisar una transcripción
+
+1. En **Analizar notas**, escribí una intervención por línea. Copiá la consigna y trabajá con un extracto anonimizado en tu sesión habitual, respetando la numeración de las líneas con texto.
+2. Abrí **Importar un análisis de notas**, pegá el JSON y elegí **Validar sugerencias**. Contrastá cada valor con el fragmento que se muestra. Se verifican las líneas, citas literales, fechas y categorías admitidas. El sentido de las paráfrasis requiere revisión humana.
+3. Marcá solo lo que quieras incorporar y elegí **Aplicar al borrador**. Si editás las notas, las referencias caducan. Volvé a comprobar los datos antes de usarlos. También podés completar todo a mano.
+4. En **Armar argumento**, escribí una objeción por línea. Para evaluar un estudio, completá la referencia inicial, el umbral y quién revisará el resultado.
+
 ## API de la biblioteca
 
 ```js
